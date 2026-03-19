@@ -1,0 +1,8 @@
+{
+  "name": "Luna - AI Arkadaşlık ve Sohbet",
+  "description": "İstanbul'un farklı semtlerinden 5 gerçekçi yapay zeka karakteriyle sesli, görüntülü ve yazılı sohbet edin.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
